@@ -1,0 +1,9 @@
+{
+  "name": "ct-product-design",
+  "version": "1.3.0",
+  "description": "Chợ Tốt Design System plugin — prototype with correct tokens, reference components, review against guidelines, and hand off to React + Linaria development",
+  "author": {
+    "name": "CT Product Design"
+  },
+  "keywords": ["design-system", "chotot", "prototyping", "tokens", "figma"]
+}

@@ -1,10 +1,1 @@
-{
-  "name": "CT Product Design",
-  "description": "Chợ Tốt Product Design team plugins — DS tokens, handoff, ideation, build, UX review",
-  "plugins": [
-    {
-      "name": "ct-product-design",
-      "path": "ct-product-design"
-    }
-  ]
-}
+{"name":"CT Product Design","description":"Chợ Tốt Product Design team plugins","plugins":[{"name":"ct-product-design","path":"ct-product-design"}]}
